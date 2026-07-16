@@ -22,4 +22,4 @@ Die Anwendung enthält drei SPA-Routen:
 - `/cv` – druckbarer Lebenslauf
 - `/anschreiben` – druckbares Anschreiben
 
-Die fertigen PDF-Dokumente liegen unter `public/documents/`. BORA-Pressebilder werden ausschließlich lokal ausgeliefert und auf der Seite gekennzeichnet. Diese Bewerbung ist keine offizielle Website von BORA.
+Die fertigen PDF-Dokumente liegen unter `public/documents/`.

@@ -173,7 +173,7 @@ function Home() {
         <div className="contact-grid"><a href="mailto:servus@marioschub.com"><small>Mail</small>servus@marioschub.com <span>↗</span></a><a href="tel:+4915155338029"><small>Telefon</small>+49 1515 5338029 <span>↗</span></a><a href="/cv"><small>Dokument</small>Lebenslauf <span>↗</span></a><a href="/anschreiben"><small>Dokument</small>Anschreiben <span>↗</span></a></div>
       </section>
     </main>
-    <footer className="site-footer"><span>Persönliche Bewerbung von Mario Schubert</span><span>Keine offizielle Website von BORA</span><a href="https://marioschub.com" target="_blank" rel="noreferrer">marioschub.com ↗</a></footer>
+    <footer className="site-footer"><span>Persönliche Bewerbung von Mario Schubert</span><a href="https://marioschub.com" target="_blank" rel="noreferrer">marioschub.com ↗</a></footer>
   </>
 }
 
