@@ -87,16 +87,6 @@ function FilmLibrary() {
 }
 
 function Home() {
-  const [motion, setMotion] = useState(false)
-  const videoRef = useRef<HTMLVideoElement>(null)
-
-  const toggleMotion = () => {
-    const video = videoRef.current
-    if (!video) return
-    if (video.paused) video.play().then(() => setMotion(true)).catch(() => setMotion(false))
-    else { video.pause(); setMotion(false) }
-  }
-
   return <>
     <a className="skip" href="#content">Zum Inhalt springen</a>
     <Header />
@@ -104,10 +94,10 @@ function Home() {
       <section className="hero" id="top">
         <div className="hero-meta"><span>Persönliche Bewerbung</span><span>Content Creator / Concept & Editorial</span><span>07 / 2026</span></div>
         <h1>Ich entwickle<br />den <em>Gedanken,</em></h1>
-        <div className="hero-tail"><p>der Text, Bild und<br />Bewegung zusammenhält.</p><span>Mario Schubert<br />Ingolstadt</span></div>
+        <div className="hero-tail"><p>der Text, Bild und<br />Bewegung zusammenhält.</p><span>Mario Schubert<br />Söll in Tirol</span></div>
         <div className="hero-images">
-          <figure className="hero-main"><img src="/media/bora/professional.jpg" alt="Reduzierte BORA Küche mit integriertem Kochfeld" /><figcaption>Bild: BORA / Presse</figcaption></figure>
-          <figure className="hero-detail"><img src="/media/bora/light.png" alt="BORA Licht über einer Kücheninsel" /><figcaption>Raum wird Atmosphäre.</figcaption></figure>
+          <figure className="hero-main"><img src="/media/interior/steiniger-kitchen-wide.jpg" alt="Küche mit markanter Naturstein-Arbeitsfläche und warmem Holz" /><figcaption>Naturstein trifft Design · Mario Schubert / WYLDWORKS</figcaption></figure>
+          <figure className="hero-detail"><img src="/media/interior/steiniger-messe-stone.jpg" alt="Nahaufnahme einer reliefartig bearbeiteten Natursteinoberfläche" /><figcaption>Steininger · Mario Schubert / WYLDWORKS</figcaption></figure>
           <div className="hero-mark" aria-hidden="true"><span>+</span><i /></div>
         </div>
         <div className="hero-opening">
@@ -134,7 +124,7 @@ function Home() {
         <div className="chapter"><span>03</span><p>Ein Format für BORA</p><small>Menschen erinnern sich an Situationen – nicht an Feature-Listen.</small></div>
         <div className="idea-title"><span>Editorial Series / 01</span><h2>DAVOR.</h2><p>Der Moment, bevor aus einer Küche ein gemeinsamer Ort wird.</p></div>
         <div className="idea-stage">
-          <figure><img src="/media/bora/pure.jpg" alt="Wohnliche Küche mit BORA Kochfeld" loading="lazy" /><figcaption>Bild: BORA / Presse</figcaption></figure>
+          <figure><img src="/media/interior/steiniger-kitchen-room.jpg" alt="Wohnliche Küche mit Naturstein, dunklen Fronten und warmem Holz" loading="lazy" /><figcaption>Naturstein trifft Design · Mario Schubert / WYLDWORKS</figcaption></figure>
           <blockquote>„Noch ist der Tisch leer. Das erste Messer liegt bereit. Jemand kommt gleich zur Tür herein.“</blockquote>
         </div>
         <div className="idea-body">
@@ -155,8 +145,8 @@ function Home() {
       <section className="material">
         <div className="material-copy"><span>Markenwirkung beginnt im Detail</span><h2>Präzise genug<br />für das Produkt.<br /><em>Menschlich genug</em><br />für die Geschichte.</h2><p>Produkte werden nicht kleiner, wenn Menschen im Mittelpunkt stehen. Sie bekommen einen Kontext, in dem ihre Qualität relevant wird.</p></div>
         <div className="material-media">
-          <video ref={videoRef} muted loop playsInline preload="none" poster="/media/gruber-hero-poster.jpg" aria-label="Architekturzeichnungen aus dem Film GRUBER.HAUS"><source src="/media/gruber-hero.mp4" type="video/mp4" /></video>
-          <button type="button" onClick={toggleMotion} aria-label={motion ? 'Video pausieren' : 'Video abspielen'}>{motion ? 'Pause' : 'Play'} <span>{motion ? 'Ⅱ' : '▶'}</span></button>
+          <img src="/media/interior/steiniger-messe-hero.jpg" alt="Skulpturale Kücheninsel aus Naturstein und Holz auf dem Steininger-Messestand" loading="lazy" />
+          <span className="material-credit">Steininger · Mario Schubert / WYLDWORKS</span>
         </div>
       </section>
 
@@ -169,14 +159,13 @@ function Home() {
           <article><span>03 / Production</span><h3>Früh entscheiden</h3><p>Kamera, Licht, Ton und Art Direction folgen einer gemeinsamen visuellen Leitidee.</p></article>
           <article><span>04 / Editorial</span><h3>Jeden Kanal ernst nehmen</h3><p>Ein Kern, aber keine bloßen Zuschnitte: Jede Ausspielung bekommt ihren eigenen Einstieg und Rhythmus.</p></article>
         </div>
-        <aside className="ai"><span>AI / redaktionell geführt</span><p>Ich nutze KI, um Recherche, Moodboards und erste Varianten zu beschleunigen. Fakten, Tonalität, Auswahl und Dramaturgie bleiben redaktionelle Entscheidungen – und damit menschliche Verantwortung.</p></aside>
       </section>
 
       <section className="proof" id="profil">
         <div className="chapter"><span>05</span><p>Erfahrung, die trägt</p><small>Konzeptstärke braucht Handwerk. Und beides braucht Verlässlichkeit.</small></div>
         <div className="proof-head"><h2>Ideen entwickeln.<br />Menschen mitnehmen.<br /><em>Qualität halten.</em></h2><div><p>Bei Achtzig20 habe ich ein Kreativteam von zwei auf mehr als zehn Mitarbeitende mit aufgebaut und im Co-Lead begleitet. Rund 100 UX-Studierende und mehr als 25 moderierte Workshops haben meinen Blick dafür geschärft, komplexe Gedanken verständlich zu machen.</p><a href="/cv">Lebenslauf ansehen ↗</a></div></div>
         <div className="numbers"><article><strong>30+</strong><p>Unternehmen seit 2023</p></article><article><strong>2→10+</strong><p>Kreativteam mit aufgebaut</p></article><article><strong>25+</strong><p>Workshops moderiert</p></article><article><strong>≈100</strong><p>UX-Studierende begleitet</p></article></div>
-        <div className="portrait-row"><figure><img src="/media/mario-contact.jpg" alt="Porträt von Mario Schubert" loading="lazy" /></figure><div><span>Mario Schubert / Ingolstadt</span><blockquote>„Ich komme gern mit einer klaren ersten Idee in den Raum. Danach wird gemeinsam geschärft, bis sie trägt.“</blockquote><p>Konzept · Text · Storyboard · Kamera · Schnitt · Postproduktion · Workshop · Content-System</p></div></div>
+        <div className="portrait-row"><figure><img src="/media/mario-contact.jpg" alt="Porträt von Mario Schubert" loading="lazy" /></figure><div><span>Mario Schubert / Söll in Tirol</span><blockquote>„Ich komme gern mit einer klaren ersten Idee in den Raum. Danach wird gemeinsam geschärft, bis sie trägt.“</blockquote><p>Konzept · Text · Storyboard · Kamera · Schnitt · Postproduktion · Workshop · Content-System</p></div></div>
       </section>
 
       <section className="contact" id="kontakt">
@@ -194,14 +183,14 @@ function CV() {
     <article className="cv-sheet">
       <header className="cv-hero"><div><span>Curriculum Vitae / 07.2026</span><h1>Mario<br />Schubert</h1><p>Konzept · Content · Bild & Bewegung</p></div><img src="/media/mario-contact.jpg" alt="Mario Schubert" /></header>
       <a className="online-cta" href="https://mario-schubert-bora.vercel.app"><span><small>Die Arbeit hinter den Stationen</small><strong>Filme, Formatidee und Arbeitsweise in der digitalen Bewerbung</strong></span><span className="online-url">mario-schubert-bora.vercel.app <b>↗</b></span></a>
-      <section className="cv-summary"><p>Ich entwickle den Gedanken, der Strategie, Text, Bild und Bewegung zusammenhält – und setze ihn von der ersten Skizze bis zur Ausspielung um.</p><dl><div><dt>Basis</dt><dd>Ingolstadt</dd></div><div><dt>Geboren</dt><dd>31.12.1995</dd></div><div><dt>Kontakt</dt><dd><a href="mailto:servus@marioschub.com">servus@marioschub.com</a><br /><a href="tel:+4915155338029">+49 1515 5338029</a></dd></div></dl></section>
+      <section className="cv-summary"><p>Ich entwickle den Gedanken, der Strategie, Text, Bild und Bewegung zusammenhält – und setze ihn von der ersten Skizze bis zur Ausspielung um.</p><dl><div><dt>Basis</dt><dd>Söll in Tirol</dd></div><div><dt>Geboren</dt><dd>31.12.1995</dd></div><div><dt>Kontakt</dt><dd><a href="mailto:servus@marioschub.com">servus@marioschub.com</a><br /><a href="tel:+4915155338029">+49 1515 5338029</a></dd></div></dl></section>
       <section className="cv-block"><h2>Berufserfahrung</h2><div className="timeline">{experience.map(([date, role, text]) => <article key={role}><span>{date}</span><div><h3>{role}</h3><p>{text}</p></div></article>)}</div></section>
       <div className="cv-columns">
         <section className="cv-block"><h2>Ausbildung</h2><article className="plain"><span>10/2018—2023</span><h3>B.Sc. User Experience Design</h3><p>Technische Hochschule Ingolstadt</p></article></section>
         <section className="cv-block"><h2>Schwerpunkte & Tools</h2><p>Konzeption · Copy · Storyboard · Kamera · Licht · Ton · Schnitt · Postproduktion · Fotografie · Content-Strategie · Workshop-Moderation</p><p>Final Cut Pro · After Effects · Adobe Premiere Pro · Lightroom · Photoshop · AI-gestützte Recherche und Produktion</p></section>
         <section className="cv-block"><h2>Sprachen</h2><dl className="languages"><div><dt>Deutsch</dt><dd>Muttersprache</dd></div><div><dt>Englisch</dt><dd>C1</dd></div><div><dt>Französisch</dt><dd>B1</dd></div></dl></section>
       </div>
-      <footer className="document-footer"><a href="https://marioschub.com">marioschub.com</a><a href="https://www.wyldworks.de">wyldworks.de</a><span>Ingolstadt / 07.2026</span></footer>
+      <footer className="document-footer"><a href="https://marioschub.com">marioschub.com</a><a href="https://www.wyldworks.de">wyldworks.de</a><span>Söll in Tirol / 07.2026</span></footer>
     </article>
   </main>
 }
@@ -210,7 +199,7 @@ function CoverLetter() {
   return <main className="document-page letter-page">
     <nav className="doc-controls"><a href="/">← Zur Bewerbung</a><a href="/cv">CV ansehen</a><a className="doc-download" href="/documents/Mario_Schubert_Anschreiben_BORA.pdf" download>Anschreiben als PDF ↓</a><button type="button" onClick={() => window.print()}>Drucken</button></nav>
     <article className="letter-sheet">
-      <header className="letter-header"><div><span>Mario Schubert × BORA</span><strong>Bewerbung / 07.2026</strong></div><aside><a href="mailto:servus@marioschub.com">servus@marioschub.com</a><a href="tel:+4915155338029">+49 1515 5338029</a><span>Ingolstadt</span></aside></header>
+      <header className="letter-header"><div><span>Mario Schubert × BORA</span><strong>Bewerbung / 07.2026</strong></div><aside><a href="mailto:servus@marioschub.com">servus@marioschub.com</a><a href="tel:+4915155338029">+49 1515 5338029</a><span>Söll in Tirol</span></aside></header>
       <div className="letter-heading"><span>Content Creator<br />Concept & Editorial</span><h1>Bewerbung als<br /><em>Content Creator /<br />Concept & Editorial</em></h1></div>
       <div className="letter-body">
         <p>Sehr geehrter Herr Friedrich,</p>
